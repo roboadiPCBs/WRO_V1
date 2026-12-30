@@ -78,3 +78,12 @@ I designed this custom 2-layer carrier PCB in KiCad to serve as the central cont
     └── vertex_dashboard.ino   # ESP32S code for Wi-Fi dashboard, motors & sensors
 ```
 
+## Hardware & Design Screenshots
+
+![Circuit Schematic](images/schematic.png)
+![3D PCB Render](images/pcb_3d.png)
+![Vendor Cart](images/cart.png)
+![Quartz Cart 1](images/Screenshot_20261229_201034.jpg)
+![Quartz Cart 2](images/Screenshot_20261229_201042.jpg)
+![Quartz Cart 3](images/Screenshot_20261229_201052.jpg)
+
